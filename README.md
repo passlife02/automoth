@@ -4,6 +4,8 @@
 
 **一条正则 → ε-NFA → DFA → 最小 DFA → 单文件离线交互工作台。** 纯 Python 标准库实现，运行时零依赖；生成的工作台不加载任何外部字体、脚本、图片或网络请求。
 
+**在线体验**：<https://passlife02.github.io/automoth/> （GitHub Pages，同一份单文件工作台）。
+
 [![CI](https://github.com/passlife02/automoth/actions/workflows/ci.yml/badge.svg)](https://github.com/passlife02/automoth/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-2f6f5e)
